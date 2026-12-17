@@ -81,7 +81,7 @@ const footer = () => `
         ${zones.map(z => `<li><a href="/${z.slug}/">Location de benne ${z.short}</a></li>`).join('\n        ')}
       </ul></div>
       <div><h2>Contact</h2><ul>
-        <li>131 Avenue Jean Jaurès<br>95100 Argenteuil</li>
+        <li>Siège : 131 Avenue Jean Jaurès<br>95100 Argenteuil<br>Dépôt : Feucherolles (78)</li>
         <li><a href="tel:${site.phoneIntl}">${site.phone}</a></li>
         <li><a href="mailto:${site.email}">${site.email}</a></li>
         <li><a href="/guides/">Guides pratiques</a></li>

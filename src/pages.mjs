@@ -94,7 +94,7 @@ export function pages({ photo, esc, site, prices, zones, faqGeneral }) {
 <section class="hero hero-home">
   ${photo('camion-benne-amovible-vaeco', 'Camion porte-benne VAECO avec deux bennes rouges sur une route de chantier', { eager: true, sizes: '100vw', w: 1440 })}
   <div class="wrap" data-enter>
-    <span class="eyebrow">Location de bennes · Argenteuil (95)</span>
+    <span class="eyebrow">Location de bennes · Yvelines (78) et ouest parisien</span>
     <h1>Location de bennes et transport BTP en Île-de-France</h1>
     <p class="lead">Bennes de 8 à 30 m³ <strong>dès 300 € HT</strong>, livraison, enlèvement et traitement des déchets inclus, 7 jours de location compris. Pour les pros du BTP comme pour les particuliers.</p>
     ${heroCta('Demander un devis gratuit')}
@@ -132,7 +132,7 @@ export function pages({ photo, esc, site, prices, zones, faqGeneral }) {
     <span class="eyebrow">À propos</span>
     <h2>Une entreprise de transport spécialisée dans la benne</h2>
     <p>Notre parc réunit les principaux modèles des chantiers BTP : bennes basculantes, hydrauliques et amovibles. Nous vous aidons à choisir la bonne benne et à la gérer, avec des tarifs abordables et une assistance technique.</p>
-    <ul class="checks"><li><strong>Simplicité</strong> : une location accessible et sans effort.</li><li><strong>Rapidité</strong> : réservation en quelques clics, livraison rapide.</li><li><strong>Proximité</strong> : un dépôt à Argenteuil, au cœur de l’Île-de-France.</li></ul>
+    <ul class="checks"><li><strong>Simplicité</strong> : une location accessible et sans effort.</li><li><strong>Rapidité</strong> : réservation en quelques clics, livraison rapide.</li><li><strong>Proximité</strong> : un dépôt à Feucherolles (78), à 30 km de Paris.</li></ul>
     <a class="link-arrow" href="/a-propos/">Qui sommes-nous</a>
   </div>
   <div class="frame">${photo('location-benne-rue-paris', 'Camion VAECO livrant une benne rouge dans une rue commerçante', { sizes: '(max-width:900px) 100vw, 45vw' })}</div>
@@ -255,7 +255,7 @@ ${ctaBand()}`,
   <div class="section-head"><h2>Les avantages VAECO</h2></div>
   <div class="grid g3">
     <div class="card lift">${icon('clock')}<h3>Rapidité</h3><p>Réservation simple et intervention rapide sur votre chantier.</p></div>
-    <div class="card lift">${icon('pin')}<h3>Proximité</h3><p>Basés à Argenteuil, nous intervenons à Paris et dans toute l’Île-de-France.</p></div>
+    <div class="card lift">${icon('pin')}<h3>Proximité</h3><p>Depuis notre dépôt de Feucherolles (78), nous intervenons dans les Yvelines, les Hauts-de-Seine, le Val-d’Oise et à Paris.</p></div>
     <div class="card lift">${icon('euro')}<h3>Prix sur devis</h3><p>Un tarif clair selon la durée, la distance et la mission.</p></div>
   </div>
 </div></section>
@@ -319,9 +319,9 @@ ${ctaBand()}`,
   out.push({
     path: '/zones-d-intervention/', priority: 0.8, crumbs: [['/zones-d-intervention/', 'Zones d’intervention']],
     title: 'Zones d’intervention : location de benne en Île-de-France | VAECO',
-    description: 'VAECO livre des bennes à Paris, dans les Hauts-de-Seine, la Seine-Saint-Denis, le Val-d’Oise, les Yvelines, le Val-de-Marne et la Seine-et-Marne.',
+    description: 'VAECO livre des bennes depuis Feucherolles (78) : Yvelines, Hauts-de-Seine, Val-d’Oise et Paris, et au-delà avec supplément selon la distance.',
     eyebrow: 'Île-de-France', h1: 'Nos zones d’intervention', heroImg: 'location-benne-rue-paris', heroAlt: 'Camion VAECO dans une rue de Paris',
-    intro: 'Depuis notre dépôt d’Argenteuil (95), nous livrons des bennes dans toute l’Île-de-France.',
+    intro: 'Depuis notre dépôt de Feucherolles (78), nous livrons des bennes dans un rayon d’environ 30 km : Yvelines, Hauts-de-Seine, Val-d’Oise et Paris. Au-delà, livraison possible avec supplément.',
     heroCta: heroCta('Demander un devis gratuit'),
     body: `<section class="section"><div class="wrap"><div class="section-head"><h2>Choisissez votre département</h2></div>${zoneLinks}</div></section>${ctaBand()}`,
   });
@@ -364,11 +364,11 @@ ${ctaBand(`Une benne ${z.prep} ?`)}`,
   /* ---------- À propos ---------- */
   out.push({
     path: '/a-propos/', crumbs: [['/a-propos/', 'À propos']],
-    title: 'À propos de VAECO : location de bennes à Argenteuil (95)',
-    description: 'VAECO, entreprise de transport spécialisée dans la location de bennes pour le BTP à Argenteuil (95) : plus de 5 ans d’expérience, des milliers de clients.',
+    title: 'À propos de VAECO : location de bennes dans les Yvelines (78)',
+    description: 'VAECO, entreprise de transport spécialisée dans la location de bennes pour le BTP dans les Yvelines (78) : plus de 5 ans d’expérience, des milliers de clients.',
     heroImg: 'camion-benne-amovible-vaeco', heroAlt: 'Camion VAECO avec ses bennes', eyebrow: 'Qui sommes-nous',
     h1: 'VAECO, spécialiste de la benne pour le BTP',
-    intro: 'Une entreprise de transport basée à Argenteuil, qui met à la disposition des professionnels et des particuliers des bennes et des camions adaptés à chaque chantier.',
+    intro: 'Une entreprise de transport, siège à Argenteuil et dépôt à Feucherolles (78), qui met à la disposition des professionnels et des particuliers des bennes et des camions adaptés à chaque chantier.',
     heroCta: heroCta('Demander un devis gratuit'),
     body: `
 <section class="section"><div class="wrap split">
@@ -500,7 +500,7 @@ ${ctaBand()}`,
     <ul class="contact-list">
       <li>${icon('phone')}<div><strong>Téléphone</strong><br><a href="tel:${site.phoneIntl}">${site.phone}</a></div></li>
       <li>${icon('mail')}<div><strong>E-mail</strong><br><a href="mailto:${site.email}">${site.email}</a></div></li>
-      <li>${icon('pin')}<div><strong>Adresse</strong><br>131 Avenue Jean Jaurès, 95100 Argenteuil</div></li>
+      <li>${icon('pin')}<div><strong>Siège social</strong><br>131 Avenue Jean Jaurès, 95100 Argenteuil<br>Dépôt : Feucherolles (78)</div></li>
     </ul>
     <div class="map-box" data-map="https://www.google.com/maps?q=131+Avenue+Jean+Jaur%C3%A8s+95100+Argenteuil&amp;output=embed">
       <div><p>La carte Google Maps dépose des cookies Google : elle ne s’affiche qu’avec votre accord.</p><button type="button" class="btn btn-ghost" data-map-accept>Afficher la carte</button>

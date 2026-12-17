@@ -23,15 +23,15 @@ Sur https://business.google.com, avec le compte Google de l'entreprise.
 | Catégorie principale | **Service de location de bennes** |
 | Catégories secondaires | Entreprise de transport routier · Service d'enlèvement des déchets · Service de location de grues |
 | Type | Entreprise de services **avec zone desservie** (si les clients ne viennent pas au dépôt, masquer l'adresse) |
-| Zone desservie | Paris · Hauts-de-Seine · Seine-Saint-Denis · Val-d'Oise · Yvelines · Val-de-Marne · Seine-et-Marne |
+| Zone desservie | Yvelines · Hauts-de-Seine · Val-d'Oise · Paris (≈ 30 km autour du dépôt de Feucherolles) |
 | Téléphone | 06 42 95 94 94 |
 | Site web | https://vaeco.fr/ |
 | Lien de réservation | https://vaeco.fr/contact/#devis |
 | Horaires | **À vous de les donner** (je n'en ai inventé aucun) |
 
-**Description (633 caractères, limite 750) :**
+**Description (619 caractères, limite 750) :**
 
-> VAECO loue des bennes avec livraison et enlèvement sur chantier ou chez les particuliers en Île-de-France, depuis son dépôt d'Argenteuil (95). Bennes de 8 à 30 m³ pour gravats, terre, déchets industriels banals (DIB), bois et déchets verts. Benne gravats 8 m³ dès 300 € HT, 7 jours de location inclus. VAECO propose aussi la location de camion ampirole avec bras de grue et chauffeur, et le transport routier de matériaux pour le BTP. Interventions à Paris, dans les Hauts-de-Seine, en Seine-Saint-Denis, dans le Val-d'Oise, les Yvelines, le Val-de-Marne et la Seine-et-Marne. Devis gratuit en ligne ou par téléphone, réponse rapide.
+> VAECO loue des bennes avec livraison et enlèvement sur chantier ou chez les particuliers, depuis son dépôt de Feucherolles (78), dans un rayon d'environ 30 km. Bennes de 8 à 30 m³ pour gravats, terre, déchets industriels banals (DIB), bois et déchets verts. Benne gravats 8 m³ dès 300 € HT, 7 jours de location inclus. VAECO propose aussi la location de camion ampirole avec bras de grue et chauffeur, et le transport routier de matériaux pour le BTP. Interventions dans les Yvelines, les Hauts-de-Seine, le Val-d'Oise et à Paris. Siège social à Argenteuil (95). Devis gratuit en ligne ou par téléphone, réponse rapide.
 
 **Services** (onglet Services, avec prix) :
 
@@ -97,13 +97,13 @@ Pour apparaître **dès demain** en haut des résultats, en attendant que le ré
 Rien n'est lancé sans votre accord sur le budget. Point de départ raisonnable : **15 à 20 € par jour**, à ajuster après 2 semaines.
 
 - **Campagne** : Réseau de recherche uniquement (décocher le Réseau Display). Objectif : appels et formulaires.
-- **Zone** : les 7 départements, option « Présence : personnes situées dans la zone ».
+- **Zone** : rayon de 30 km autour de Feucherolles (78), option « Présence : personnes situées dans la zone ».
 - **Suivi** : compter les clics sur le numéro de téléphone et l'arrivée sur la page `/merci/` (= devis envoyé).
 - **Mots-clés** (en expression exacte ou expression) :
   `location benne`, `location benne gravats`, `benne gravats`, `location benne 10m3`, `location benne paris`, `location benne val d'oise`, `location benne hauts de seine`, `location benne 93`, `location benne dib`, `location camion ampirole`, `camion bras de grue avec chauffeur`
 - **Mots-clés à exclure** : `gratuit`, `emploi`, `recrutement`, `occasion`, `achat`, `vendre`, `jouet`, `big bag`, `déchetterie horaires`
 - **Annonce** (titres de 30 caractères max., descriptions de 90 max., déjà vérifiés) :
-  - Titres : `Location de Benne en IDF` · `Benne Gravats dès 300 € HT` · `Livraison sur Votre Chantier` · `Devis Gratuit et Rapide` · `Bennes de 8 à 30 m³` · `Dépôt à Argenteuil (95)` · `Camion Ampirole avec Grue`
+  - Titres : `Location de Benne en IDF` · `Benne Gravats dès 300 € HT` · `Livraison sur Votre Chantier` · `Devis Gratuit et Rapide` · `Bennes de 8 à 30 m³` · `Dépôt à Feucherolles (78)` · `Camion Ampirole avec Grue`
   - Descriptions : `Bennes pour gravats, terre, DIB, bois et végétaux. 7 jours de location inclus.` · `Paris, 92, 93, 95, 78, 94 et 77. Demandez votre devis en ligne ou appelez-nous.`
   - Extension d'appel : 06 42 95 94 94. Liens annexes : Tarifs · Benne gravats · Benne DIB · Zones d'intervention.
 
