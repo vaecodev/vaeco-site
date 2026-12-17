@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /merci/
+Disallow: /contact.php
+Disallow: /data/
+
+Sitemap: https://vaeco.fr/sitemap.xml
